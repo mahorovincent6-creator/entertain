@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entertainment Form</title>
+</head>
+<body>
+
+  <h2>Entertainment Form</h2>
+
+  <form>
+
+    <label>Full Name:</label><br>
+    <input type="text" placeholder="Enter your name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
+
+    <label>Favorite Music:</label><br>
+    <input type="text" placeholder="Favorite artist or song"><br><br>
+
+    <label>Favorite Movie:</label><br>
+    <input type="text" placeholder="Favorite movie"><br><br>
+
+    <label>Hobby:</label><br>
+    <input type="text" placeholder="Your hobby"><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female<br><br>
+
+    <label>Entertainment Type:</label><br>
+    <input type="checkbox"> Music
+    <input type="checkbox"> Movies
+    <input type="checkbox"> Games<br><br>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
